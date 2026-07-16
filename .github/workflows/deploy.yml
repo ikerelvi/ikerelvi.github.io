@@ -3,7 +3,7 @@ name: Deploy React to GitHub Pages
 on:
   push:
     branches:
-      - new-version
+      - reactspa-version
 
 permissions:
   contents: read
