@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecting…</title>
+    <script>
+      // GitHub Pages SPA fallback. Encodes the current path as a query
+      // string and redirects to the app root, where index.html restores it.
+      (function () {
+        var l = window.location;
+        var segmentCount = 0; // set to 1 if hosting under /repo-name/
+        var path =
+          l.pathname
+            .split("/")
+            .slice(1 + segmentCount)
+            .join("/")
+            .replace(/&/g, "~and~");
+        var search = l.search ? l.search.slice(1).replace(/&/g, "~and~") : "";
+        var q = "?/" + path + (search ? "&" + search : "");
+        l.replace(
+          l.protocol +
+            "//" +
+            l.host +
+            l.pathname.split("/").slice(0, 1 + segmentCount).join("/") +
+            "/" +
+            q +
+            l.hash
+        );
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
