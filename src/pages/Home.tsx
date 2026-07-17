@@ -48,7 +48,7 @@ export default function Home() {
             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-3 py-1.5">
               <EqualizerBars bars={4} className="h-3" />
               <span className="font-mono-brand text-xs uppercase tracking-widest text-muted-foreground">
-                Barcelona · Available for work
+                Utrecht · Available for work
               </span>
             </div>
             <h1 className="font-display text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl md:text-6xl">
@@ -95,7 +95,7 @@ export default function Home() {
             What I do
           </h2>
           <span className="font-mono-brand text-xs uppercase tracking-widest text-muted-foreground">
-            01 — Services
+            Services
           </span>
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -135,7 +135,7 @@ export default function Home() {
             </p>
             <div className="mt-8">
               <span className="font-mono-brand text-xs uppercase tracking-widest text-muted-foreground">
-                Tools & platforms
+                Official Certifications
               </span>
               <div className="mt-4 flex flex-wrap gap-2">
                 {tools.map((t) => (

@@ -31,10 +31,21 @@ export default function About() {
             Hi, I'm Iker Elvi
           </h1>
           <p className="mt-5 text-lg text-muted-foreground">
-            I'm an audio engineer and sound designer working across music production,
-            post-production for film and game audio. I bring a technical + creative approach to
+            I'm an Audio Engineer and Sound Designer recently relocated to the <b>Netherlands</b>, where I'm looking to contribute to creative teams
+            across music, post-production, and interactive media.
+            Before graduating from <b>SAE Institute Barcelona</b>, I had already started my professional career in the audiovisual industry. During my 
+            studies, I joined <b>Deluxe</b>, one of the world's leading media and entertainment service providers, gaining hands-on experience in 
+            professional post-production workflows. Shortly afterwards, I was also invited to join the technical team at <b>SAE Institute Barcelona</b>, where 
+            I supported students, maintained professional studio facilities, and helped ensure the smooth operation of practical sessions.
+            Alongside my professional experience, I've collaborated on a range of music productions while developing expertise in dialogue editing, sound 
+            design, audio restoration, mixing, and post-production. Working across both music and audiovisual projects has allowed me to build a versatile 
+            skill set that combines technical precision with creative problem-solving.
+            Having recently moved to the Netherlands, I'm excited to bring this international experience to new projects and continue growing within the 
+            audio and post-production industry.
+            I bring a technical + creative approach to
             every project, blending recording, mixing, mastering and sound design with a decade of
             experience in software development.
+
           </p>
         </div>
       </section>

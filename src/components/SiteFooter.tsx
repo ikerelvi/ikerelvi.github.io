@@ -49,7 +49,7 @@ export function SiteFooter() {
 
         <div className="mt-12 border-t border-border/60 pt-6">
           <p className="font-mono-brand text-xs text-muted-foreground">
-            © {new Date().getFullYear()} Iker Elvi — Barcelona
+            © {new Date().getFullYear()} Iker Elvi — Utrecht
           </p>
         </div>
       </div>
