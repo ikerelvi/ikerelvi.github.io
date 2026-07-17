@@ -29,7 +29,7 @@ export default function Contact() {
 
         <div className="mt-4 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm text-muted-foreground">
           <span className="inline-flex items-center gap-2">
-            <MapPin className="h-4 w-4 text-primary" /> Barcelona, Spain
+            <MapPin className="h-4 w-4 text-primary" /> Utrecht, Netherlands
           </span>
           <a
             href="https://www.youtube.com/channel/UCdO-1raB30DM_eN7MB4Hadg"
