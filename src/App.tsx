@@ -8,6 +8,8 @@ import Music from "./pages/Music";
 import PostProduction from "./pages/PostProduction";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
+import Journal from "./pages/Journal";
+import JournalArticle from "./pages/JournalArticle";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -28,6 +30,8 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/music" element={<Music />} />
           <Route path="/post-production" element={<PostProduction />} />
+          <Route path="/journal" element={<Journal />} />
+          <Route path="/journal/:slug" element={<JournalArticle />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
         </Routes>

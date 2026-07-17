@@ -51,7 +51,7 @@ const releases: Release[] = [
   {
     title: "Something starts to Break",
     artist: "XNIGHT",
-    year: "2017",
+    year: "2020",
     genre: "Alternative Rock",
     role: "Production · Composition · Guitar",
     embed: "https://open.spotify.com/embed/album/6bZlMADOXuve4L9WPefvPt?utm_source=generator&theme=0",
