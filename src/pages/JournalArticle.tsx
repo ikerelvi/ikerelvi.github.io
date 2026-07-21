@@ -5,6 +5,8 @@ import { usePageMeta } from "@/lib/use-page-meta";
 import { loadJournalArticle } from "@/lib/journal-loader";
 import { JournalImage } from "@/components/JournalImage";
 import { JournalHeader } from "@/components/JournalHeader";
+import { YouTubeEmbed } from "@/components/YoutubeEmbed";
+import { SpotifyEmbed } from "@/components/SpotifyEmbed";
 
 export default function JournalArticle() {
   const { slug } = useParams();
@@ -82,6 +84,8 @@ export default function JournalArticle() {
         <Article
           components={{
             JournalImage,
+            YouTubeEmbed,
+            SpotifyEmbed
           }}
         />
       </div>

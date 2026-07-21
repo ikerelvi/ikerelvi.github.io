@@ -16,6 +16,30 @@ export const journalEntries = [
   category: "Post-Production",
   title: "My First Steps Into Professional Audio Post-Production at Deluxe",
   description: "My first professional experience as an Audio Editor at Deluxe, working on dialogue editing, recording sessions and quality control for international film and streaming projects."  
+},
+
+{
+  slug: "recreating-jurassic-park-my-first-film-sound-project",
+  year: "2025",
+  category: "Post-Production",
+  title: "Recreating Jurassic Park: My First Film Sound Post-Production Project",
+  description: "A complete film sound post-production project where I recreated the audio experience of a Jurassic Park scene, including Foley, ADR, sound design and 5.1 surround mixing."
+},
+
+{
+  slug: "producing-an-acoustic-ep-with-von-paio",
+  year: "2025",
+  category: "Music Production",
+  title: "Producing an Acoustic EP: Creating Space With Only Voice and Guitar",
+  description: "The story behind producing Von Paio's acoustic EP, where the challenge was creating a rich and engaging sound using only voice and guitar."
+},
+
+{
+  slug: "my-first-music-production-vlack-carmen",
+  year: "2024",
+  category: "Music Production",
+  title: "My First Music Production: Recording Vlack Carmen's 'Mama's Boy'",
+  description: "The story behind my first complete music production project, recording and mixing Vlack Carmen's 'Mama's Boy' from pre-production to final master."
 }
 
 ] as const;
