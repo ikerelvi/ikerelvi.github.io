@@ -1,22 +1,36 @@
 import { useParams } from "react-router-dom";
+import { useEffect, useState } from "react";
 import { journalEntries } from "@/data/journal";
 import { usePageMeta } from "@/lib/use-page-meta";
+import { loadJournalArticle } from "@/lib/journal-loader";
+import { JournalImage } from "@/components/JournalImage";
+import { JournalHeader } from "@/components/JournalHeader";
 
 export default function JournalArticle() {
   const { slug } = useParams();
 
-  const article = journalEntries.find(
+  const [Article, setArticle] = useState<React.ComponentType | null>(null);
+
+  const metadata = journalEntries.find(
     (entry) => entry.slug === slug
   );
 
   usePageMeta({
-    title: article
-      ? `${article.title} — Iker Elvi`
+    title: metadata
+      ? `${metadata.title} — Iker Elvi`
       : "Journal — Iker Elvi",
-    description: article?.description ?? "",
+    description: metadata?.description ?? "",
   });
 
-  if (!article) {
+  useEffect(() => {
+    if (!slug) return;
+
+    loadJournalArticle(slug).then((component) => {
+      setArticle(() => component);
+    });
+  }, [slug]);
+
+  if (!metadata) {
     return (
       <section className="mx-auto max-w-6xl px-6 py-24">
         <h1 className="font-display text-4xl font-bold">
@@ -26,25 +40,51 @@ export default function JournalArticle() {
     );
   }
 
+  if (!Article) {
+    return (
+      <section className="mx-auto max-w-6xl px-6 py-24">
+        <p className="text-muted-foreground">
+          Loading article...
+        </p>
+      </section>
+    );
+  }
+
   return (
-    <article className="mx-auto max-w-3xl px-6 py-16 md:py-24">
-      <span className="font-mono-brand text-xs uppercase tracking-widest text-primary">
-        {article.category}
-      </span>
+      <article className="mx-auto max-w-4xl px-6 py-16 md:py-24">
+      <JournalHeader
+        category={metadata.category}
+        title={metadata.title}
+        description={metadata.description}
+        year={metadata.year}
+      />
 
-      <h1 className="mt-5 font-display text-4xl font-bold tracking-tight sm:text-5xl">
-        {article.title}
-      </h1>
-
-      <p className="mt-6 text-lg text-muted-foreground">
-        {article.description}
-      </p>
-
-    <div className="mt-12 border-t border-border pt-8">
-    <div className="whitespace-pre-line text-muted-foreground leading-relaxed">
-        {article.content}
-    </div>
-    </div>
+      <div
+          className="
+            prose 
+            prose-base
+            dark:prose-invert
+            prose-headings:font-display
+            prose-headings:text-foreground
+            prose-p:text-muted-foreground
+            prose-strong:text-foreground
+            prose-a:text-primary
+            prose-a:no-underline
+            hover:prose-a:underline
+            prose-blockquote:border-primary
+            prose-img:rounded-2xl
+            prose-img:border
+            prose-img:border-border
+            mt-12
+            max-w-none
+          "
+        >
+        <Article
+          components={{
+            JournalImage,
+          }}
+        />
+      </div>
     </article>
   );
 }
