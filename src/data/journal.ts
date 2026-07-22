@@ -6,7 +6,7 @@ export const journalEntries = [
   category: "Career",
   title: "From Code to Sound: My Journey Into Audio",
   description:
-    "After 10 years working as a software developer, I decided to follow the passion that had always been there: sound. This is the story of how I moved from technology to audio production and started a new professional chapter.",
+    "Technology, music and a decade in software eventually led me back to the career I had always wanted.",
   published: true,
 },
 

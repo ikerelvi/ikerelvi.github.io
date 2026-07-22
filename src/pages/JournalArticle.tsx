@@ -5,6 +5,7 @@ import { usePageMeta } from "@/lib/use-page-meta";
 import { loadJournalArticle } from "@/lib/journal-loader";
 import { JournalImage } from "@/components/JournalImage";
 import { JournalHeader } from "@/components/JournalHeader";
+import { JournalMeta } from "@/components/JournalMeta";
 import { YouTubeEmbed } from "@/components/YoutubeEmbed";
 import { SpotifyEmbed } from "@/components/SpotifyEmbed";
 
@@ -84,6 +85,7 @@ export default function JournalArticle() {
         <Article
           components={{
             JournalImage,
+            JournalMeta,
             YouTubeEmbed,
             SpotifyEmbed
           }}
