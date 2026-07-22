@@ -1,6 +1,5 @@
 export const journalEntries = [
 
-  
 {
   slug: "leaving-software-behind-my-journey-into-audio",
   year: "2023",
@@ -8,6 +7,7 @@ export const journalEntries = [
   title: "From Code to Sound: My Journey Into Audio",
   description:
     "After 10 years working as a software developer, I decided to follow the passion that had always been there: sound. This is the story of how I moved from technology to audio production and started a new professional chapter.",
+  published: true,
 },
 
 {
@@ -15,7 +15,9 @@ export const journalEntries = [
   year: "2025",
   category: "Post-Production",
   title: "My First Steps Into Professional Audio Post-Production at Deluxe",
-  description: "My first professional experience as an Audio Editor at Deluxe, working on dialogue editing, recording sessions and quality control for international film and streaming projects."  
+  description:
+    "My first professional experience as an Audio Editor at Deluxe, working on dialogue editing, recording sessions and quality control for international film and streaming projects.",
+  published: false,
 },
 
 {
@@ -23,7 +25,9 @@ export const journalEntries = [
   year: "2025",
   category: "Post-Production",
   title: "Recreating Jurassic Park: My First Film Sound Post-Production Project",
-  description: "A complete film sound post-production project where I recreated the audio experience of a Jurassic Park scene, including Foley, ADR, sound design and 5.1 surround mixing."
+  description:
+    "A complete film sound post-production project where I recreated the audio experience of a Jurassic Park scene, including Foley, ADR, sound design and 5.1 surround mixing.",
+  published: false,
 },
 
 {
@@ -31,7 +35,9 @@ export const journalEntries = [
   year: "2025",
   category: "Music Production",
   title: "Producing an Acoustic EP: Creating Space With Only Voice and Guitar",
-  description: "The story behind producing Von Paio's acoustic EP, where the challenge was creating a rich and engaging sound using only voice and guitar."
+  description:
+    "The story behind producing Von Paio's acoustic EP, where the challenge was creating a rich and engaging sound using only voice and guitar.",
+  published: false,
 },
 
 {
@@ -39,7 +45,9 @@ export const journalEntries = [
   year: "2024",
   category: "Music Production",
   title: "My First Music Production: Recording Vlack Carmen's 'Mama's Boy'",
-  description: "The story behind my first complete music production project, recording and mixing Vlack Carmen's 'Mama's Boy' from pre-production to final master."
+  description:
+    "The story behind my first complete music production project, recording and mixing Vlack Carmen's 'Mama's Boy' from pre-production to final master.",
+  published: false,
 }
 
 ] as const;

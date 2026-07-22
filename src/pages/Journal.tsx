@@ -26,12 +26,11 @@ export default function Journal() {
         </p>
 
         <div className="mt-16">
-          {journalEntries.map((entry) => (
-            <JournalEntry
-              key={entry.slug}
-              {...entry}
-            />
-          ))}
+          {journalEntries
+            .filter((entry) => entry.published)
+            .map((entry) => (
+              <JournalEntry key={entry.slug} {...entry} />
+            ))}
         </div>
       </section>
     </div>
