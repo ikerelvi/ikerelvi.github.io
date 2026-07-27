@@ -17,7 +17,7 @@ export const journalEntries = [
   title: "My First Steps Into Professional Audio Post-Production at Deluxe",
   description:
     "My first professional experience as an Audio Editor at Deluxe, working on dialogue editing, recording sessions and quality control for international film and streaming projects.",
-  published: false,
+  published: true,
 },
 
 {
