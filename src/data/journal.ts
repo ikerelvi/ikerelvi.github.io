@@ -27,7 +27,7 @@ export const journalEntries = [
   title: "Recreating Jurassic Park: My First Film Sound Post-Production Project",
   description:
     "A complete film sound post-production project where I recreated the audio experience of a Jurassic Park scene, including Foley, ADR, sound design and 5.1 surround mixing.",
-  published: false,
+  published: true,
 },
 
 {
