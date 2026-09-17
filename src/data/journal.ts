@@ -31,6 +31,16 @@ export const journalEntries = [
 },
 
 {
+  slug: "learning-from-flemming-rasmussen",
+  year: "2025",
+  category: "Music Production",
+  title: "Learning from Flemming Rasmussen",
+  description:
+    "A look back at assisting Flemming Rasmussen's masterclass at SAE Barcelona and the recording, mixing and production lessons I took away from the session.",
+  published: true,
+},
+
+{
   slug: "producing-an-acoustic-ep-with-von-paio",
   year: "2025",
   category: "Music Production",
